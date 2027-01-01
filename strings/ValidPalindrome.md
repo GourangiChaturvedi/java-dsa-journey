@@ -9,6 +9,7 @@ Approach 1 – Two Pointers (independently implemented by you)
 - Return false on a mismatch; otherwise, move both pointers inward.
 - Time: O(n)
 - Auxiliary space: O(1)
+
 Approach 2 – Cleaned String + Reverse
 
 A possible alternative is to create a cleaned, lowercase string using StringBuilder, reverse it, and compare it with the original cleaned string.
